@@ -71,4 +71,5 @@ To contribute to a cybersecurity team by applying my experience in security oper
 
 
 ## Projects
- - Test
+[Detection Lab](https://github.com/RobertoGuzmanV/Detection-Lab)
+
