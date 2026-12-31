@@ -72,6 +72,9 @@ To contribute to a cybersecurity team by applying my experience in security oper
 
 ## Projects
 [Detection Lab](https://github.com/RobertoGuzmanV/Detection-Lab)
+Installed Splunk Enterprise in a controlled lab, ingested and analyzed security logs, and used searches to investigate
+event data and identify patterns
 
 [Microsoft Entra ID Lab](https://github.com/RobertoGuzmanV/Entra-ID-Identity-Lifecycle-Lab)
-
+Configured a simulated tenant, managed users and security groups, assigned enterprise applications, and explored
+Conditional Access, Privileged Identity Management (PIM), and automated employee lifecycle workflows.
